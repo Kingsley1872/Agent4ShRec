@@ -1,7 +1,3 @@
-# AgentAttack
-
-AgentAttack is a project designed to simulate and analyze attacks on recommendation systems. It provides tools for generating fake user profiles, poisoning reviews with fake ratings, and evaluating the impact of such attacks on recommendation models.
-
 ## Project Structure
 
 ```
